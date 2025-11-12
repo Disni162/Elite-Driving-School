@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.UserController">
+   <children>
+      <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <AnchorPane fx:id="anc1" layoutX="36.0" layoutY="31.0" prefHeight="655.0" prefWidth="920.0" style="-fx-border-color: black; -fx-border-width: 3;">
+               <children>
+                  <ImageView fx:id="logo1" fitHeight="84.0" fitWidth="139.0" layoutX="69.0" layoutY="125.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../Driving_school_orm%20(2)/src/main/resources/images/logopng.png" />
+                     </image>
+                  </ImageView>
+                  <Label fx:id="labCustDash" layoutX="304.0" layoutY="38.0" text="User Management">
+                     <font>
+                        <Font name="System Bold" size="32.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop>
+                                 <color>
+                                    <Color red="0.1666666716337204" green="0.46885964274406433" blue="0.6315789222717285" />
+                                 </color>
+                              </Stop>
+                              <Stop offset="1.0">
+                                 <color>
+                                    <Color red="0.0364583320915699" green="0.012731481343507767" blue="0.25" />
+                                 </color>
+                              </Stop>
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+                  <VBox fx:id="CustVbox" layoutX="304.0" layoutY="95.0" prefHeight="227.0" prefWidth="187.0" spacing="7.0">
+                     <children>
+                        <Label fx:id="lblcustId" lineSpacing="20.0" prefHeight="30.0" prefWidth="164.0" text="UserName" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lbl1stname" prefHeight="30.0" prefWidth="157.0" text="Password" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lbl2ndName" prefHeight="30.0" prefWidth="164.0" text="Email" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblcontact" prefHeight="30.0" prefWidth="102.0" text="Role" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <VBox layoutX="523.0" layoutY="102.0" prefHeight="209.0" prefWidth="192.0" spacing="10.0">
+                     <children>
+                        <TextField fx:id="txtUsername" style="-fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C); -fx-background-color: transperant;" />
+                        <TextField fx:id="txtPassword" style="-fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C); -fx-background-color: transperant;" />
+                        <TextField fx:id="txtEmail" style="-fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C); -fx-background-color: transperant;" />
+                        <ComboBox fx:id="cmbRole" prefHeight="26.0" prefWidth="192.0" />
+                     </children>
+                  </VBox>
+                  <TableView fx:id="table" layoutX="243.0" layoutY="340.0" onMouseClicked="#loadTableOnClicked" prefHeight="197.0" prefWidth="500.0">
+                     <columns>
+                        <TableColumn fx:id="colUserId" prefWidth="100.0" text="User Id" />
+                        <TableColumn fx:id="colUsername" prefWidth="122.0" text="Password" />
+                        <TableColumn fx:id="colEmail" prefWidth="134.0" text="Email" />
+                        <TableColumn fx:id="colRole" prefWidth="142.0" text="Role" />
+                     </columns>
+                  </TableView>
+                  <Button fx:id="btndelete" layoutX="50.0" layoutY="384.0" mnemonicParsing="false" onAction="#GoToDeleteOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #cc0000;" text="Delete" textFill="WHITE" />
+                  <Button fx:id="btnupdate" layoutX="50.0" layoutY="425.0" mnemonicParsing="false" onAction="#GoToUpadateOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #000066;" text="Update" textFill="WHITE" />
+                  <Button fx:id="btnsave" layoutX="50.0" layoutY="471.0" mnemonicParsing="false" onAction="#GoToSaveOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #006600;" text="Save" textFill="WHITE" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

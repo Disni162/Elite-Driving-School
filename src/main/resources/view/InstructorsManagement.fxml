@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="AnchorPane" prefHeight="854.0" prefWidth="1226.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.InstructorsManagementController">
+   <children>
+      <AnchorPane layoutY="-1.0" prefHeight="855.0" prefWidth="1483.0">
+         <children>
+            <AnchorPane fx:id="anc2" layoutX="24.0" layoutY="20.0" prefHeight="655.0" prefWidth="920.0" style="-fx-border-color: black; -fx-border-width: 3;">
+               <children>
+                  <ImageView fx:id="logo1" fitHeight="84.0" fitWidth="139.0" layoutX="69.0" layoutY="125.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/logopng.png" />
+                     </image>
+                  </ImageView>
+                  <Label fx:id="labCustDash" layoutX="304.0" layoutY="38.0" text="Instructors  Management">
+                     <font>
+                        <Font name="System Bold" size="32.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop>
+                                 <color>
+                                    <Color red="0.1666666716337204" green="0.46885964274406433" blue="0.6315789222717285" />
+                                 </color>
+                              </Stop>
+                              <Stop offset="1.0">
+                                 <color>
+                                    <Color red="1.0" green="1.0" blue="1.0" />
+                                 </color>
+                              </Stop>
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+                  <VBox fx:id="CustVbox" layoutX="304.0" layoutY="95.0" prefHeight="227.0" prefWidth="187.0" spacing="7.0">
+                     <children>
+                        <Label fx:id="lblcustId" lineSpacing="20.0" prefHeight="30.0" prefWidth="164.0" text="Instructor ID" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lbl1stname" prefHeight="30.0" prefWidth="157.0" text="Instructor Name" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblcontact" prefHeight="30.0" prefWidth="102.0" text="Contact" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lbladdress" prefHeight="30.0" prefWidth="102.0" text="Address" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <VBox layoutX="523.0" layoutY="102.0" prefHeight="234.0" prefWidth="192.0" spacing="10.0">
+                     <children>
+                        <TextField fx:id="txtInstuctorId" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                        <TextField fx:id="txtFirstName" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                        <TextField fx:id="txtInstuctorContact" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                        <TextField fx:id="txtInstuctorAddress" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                     </children>
+                  </VBox>
+                  <TableView fx:id="Table" layoutX="217.0" layoutY="349.0" onMouseClicked="#tableLoadOnclick" prefHeight="197.0" prefWidth="587.0">
+                     <columns>
+                        <TableColumn fx:id="InstuctorIdColumn" prefWidth="100.0" text="Instructor ID" />
+                        <TableColumn fx:id="Instuctor1stNameColumn" prefWidth="162.0" text="Instructor Name" />
+                        <TableColumn fx:id="InstuctorContactColumn" prefWidth="143.0" text="Contact" />
+                        <TableColumn fx:id="InstuctorAddressColumn" prefWidth="180.0" text="Address" />
+                     </columns>
+                  </TableView>
+                  <Button fx:id="btnInstuctordelete" layoutX="33.0" layoutY="396.0" mnemonicParsing="false" onAction="#GoToDeleteOnAction" prefHeight="26.0" prefWidth="170.0" style="-fx-background-color: #cc0000;" text="Delete" textFill="WHITE" />
+                  <Button fx:id="btnInstuctorupdate" layoutX="33.0" layoutY="447.0" mnemonicParsing="false" onAction="#GoToUpdateOnAction" prefHeight="26.0" prefWidth="170.0" style="-fx-background-color: #000066;" text="Update" textFill="WHITE" />
+                  <Button fx:id="btnInstuctorsave" layoutX="33.0" layoutY="493.0" mnemonicParsing="false" onAction="#GoToSaveOnAction" prefHeight="26.0" prefWidth="170.0" style="-fx-background-color: #006600;" text="Save" textFill="WHITE" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

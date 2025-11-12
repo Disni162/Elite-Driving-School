@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anc1" prefHeight="613.0" prefWidth="986.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.StudentManagementController">
+   <children>
+      <AnchorPane fx:id="anc2" layoutX="26.0" layoutY="31.0" prefHeight="655.0" prefWidth="920.0" style="-fx-border-color: black; -fx-border-width: 3;">
+         <children>
+            <ImageView fx:id="logo1" fitHeight="84.0" fitWidth="139.0" layoutX="69.0" layoutY="125.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/logopng.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="labCustDash" layoutX="304.0" layoutY="38.0" text="Student Management">
+               <font>
+                  <Font name="System Bold" size="32.0" />
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.1666666716337204" green="0.46885964274406433" blue="0.6315789222717285" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.07894736528396606" green="0.0054824561811983585" blue="0.0054824561811983585" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <TableView fx:id="Table" layoutX="276.0" layoutY="340.0" onMouseClicked="#tableLoadOnclick" prefHeight="197.0" prefWidth="568.0">
+               <columns>
+                  <TableColumn fx:id="StudentIdColumn" prefWidth="83.0" text="Student ID" />
+                  <TableColumn fx:id="nameColumn" prefWidth="115.0" text="Student Name" />
+                  <TableColumn fx:id="ContactColumn" prefWidth="113.0" text="Contact" />
+                  <TableColumn fx:id="DateColumn" prefWidth="127.0" text="Date" />
+                  <TableColumn fx:id="RegDateColumn" prefWidth="131.0" text="Reg-Date" />
+               </columns>
+            </TableView>
+            <Button fx:id="btndelete" layoutX="50.0" layoutY="384.0" mnemonicParsing="false" onAction="#GoToDeleteOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #cc0000;" text="Delete" textFill="WHITE" />
+            <Button fx:id="btnupdate" layoutX="50.0" layoutY="425.0" mnemonicParsing="false" onAction="#GoToUpdateOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #000066;" text="Update" textFill="WHITE" />
+            <Button fx:id="btnsave" layoutX="50.0" layoutY="471.0" mnemonicParsing="false" onAction="#GoToSaveOnAction" prefHeight="26.0" prefWidth="164.0" style="-fx-background-color: #006600;" text="Save" textFill="WHITE" />
+            <VBox fx:id="CustVbox" layoutX="304.0" layoutY="96.0" prefHeight="234.0" prefWidth="187.0" spacing="7.0">
+               <children>
+                  <Label fx:id="lblcustId" lineSpacing="20.0" prefHeight="30.0" prefWidth="164.0" text="Student ID" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lbl1stname" prefHeight="30.0" prefWidth="157.0" text="Student Name" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblcontact" prefHeight="30.0" prefWidth="102.0" text="Contact" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lbl2ndName" prefHeight="30.0" prefWidth="164.0" text="DOB  " textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lbladdress" prefHeight="30.0" prefWidth="102.0" text="Reg-Date" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lbladdress1" prefHeight="30.0" prefWidth="102.0" text="Select Courses" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox layoutX="513.0" layoutY="105.0" prefHeight="234.0" prefWidth="192.0" spacing="10.0">
+               <children>
+                  <TextField fx:id="txtStudentId" prefHeight="26.0" prefWidth="252.0" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                  <TextField fx:id="txtStudentName" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                  <TextField fx:id="txtContact" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                  <DatePicker fx:id="Date" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                  <DatePicker fx:id="txtRegDate" style="-fx-background-color: transperant; -fx-border-color: linear-gradient(to bottom, #02C3BD, #4E148C);" />
+                  <ComboBox fx:id="combox" prefHeight="26.0" prefWidth="193.0" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

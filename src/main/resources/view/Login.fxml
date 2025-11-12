@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="loginAnc" prefHeight="600.0" prefWidth="1000.0" style="-fx-background-color: linear-gradient(to right, #0C342C, #076653,#E3EF26);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.LoginController">
+   <children>
+
+
+      <AnchorPane fx:id="ancPane2" layoutX="302.0" layoutY="136.0" prefHeight="450.0" prefWidth="714.0" style="-fx-background-color: rgba(255,255,255,0.15);                          -fx-background-radius: 25;                          -fx-border-color: rgba(255,255,255,0.5);                          -fx-border-radius: 25;                          -fx-border-width: 1.5;">
+         <effect>
+            <DropShadow color="#00000055" radius="20.0" />
+         </effect>
+
+         <children>
+
+            <Label fx:id="lbtitle" alignment="CENTER" layoutX="150.0" layoutY="26.0" prefWidth="420.0" text="LOGIN" textFill="#0c342c">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+
+
+            <Label fx:id="Lblusername" layoutX="252.0" layoutY="104.0" text="Username" textFill="white">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="Txtuser" layoutX="252.0" layoutY="140.0" prefWidth="300.0" promptText="Enter username" style="-fx-background-color: transparent;                               -fx-border-color: white;                               -fx-border-width: 0 0 1.5px;                               -fx-text-fill: white;                               -fx-prompt-text-fill: #dddddd;" />
+
+
+            <Label fx:id="lblPassword" layoutX="252.0" layoutY="187.0" text="Password" textFill="white">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <PasswordField fx:id="txtPassword" layoutX="252.0" layoutY="225.0" prefWidth="300.0" promptText="Enter password" style="-fx-background-color: transparent;                                   -fx-border-color: white;                                   -fx-border-width: 0 0 1.5px;                                   -fx-text-fill: white;                                   -fx-prompt-text-fill: #dddddd;" />
+
+
+            <Button fx:id="btnLogin" layoutX="182.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLog" prefHeight="45.0" prefWidth="420.0" style="-fx-background-color: linear-gradient(to right, #003332, #E3B8B8);                            -fx-background-radius: 30;                            -fx-text-fill: white;                            -fx-font-weight: bold;                            -fx-font-size: 15px;" text="Login" />
+         </children>
+      </AnchorPane>
+
+   </children>
+</AnchorPane>
